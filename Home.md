@@ -3,7 +3,7 @@ Welcome to the ImposeCalculator wiki!
 Printing a form is a process that requires some serious technical knowledge. One of them is the editing process, ie the process in which we choose in which paper dimension we can print our form. The main parameter is the dimension of the page of our form. The calculator relieves you from calculating this parameter. With respect to the basic parameters of offset printing, it suggests the paper and the shape in which your document fits best. The calculation is done with professional precision and the description gives a first idea of ​​how it can be printed. The following are the basic instructions for using utility.
 ## Main Window
 ![]( https://pithos.okeanos.grnet.gr/public/bsE2yhT1X68lliPibYBAA7)
-![]( https://pithos.okeanos.grnet.gr/public/ylBsbeFhv1hfQpbst7qsX3)
+![]( https://pithos.okeanos.grnet.gr/public/TVrzcS3gKxJsAIwiE6Ynj4)
 
 The main window consists of two tabs. 
 **In the first tab** in the "dimensions" box we write the dimension (width and height) in millimeters, we check the one page button if our form consists of only one page. Pressing our button displays the following:
